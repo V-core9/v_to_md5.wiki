@@ -1,4 +1,4 @@
-## Welcome to the **v_to_md5** wiki!
+🙋‍♂️ Welcome to the **v_to_md5** wiki!
 
 ❔ About
 Safely generate md5 hash value from a string using crypto in node.js
