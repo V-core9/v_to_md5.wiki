@@ -1,0 +1,1 @@
+Just a sample to be used as placeholder.
